@@ -15,6 +15,29 @@
   "use strict";
 
   var FR = {
+    "December 2026 · Brut Afrique and Ivorian media": "Décembre 2026 · Brut Afrique et médias ivoiriens",
+    "AToure brought Tiakola to Yopougon for a morning with Mayor Adama Bictogo, five days before his Abidjan concert. Concept, strategy and execution by AToure, in collaboration with the Mairie de Yopougon.": "AToure a emmené Tiakola à Yopougon pour une matinée avec le maire Adama Bictogo, cinq jours avant son concert à Abidjan. Concept, stratégie et exécution par AToure, en collaboration avec la Mairie de Yopougon.",
+    "Yopougon, Abidjan · 15 December 2026": "Yopougon, Abidjan · 15 décembre 2026",
+    "A morning in Yopougon with Tiakola and Mayor Adama Bictogo, five days before his Abidjan concert.": "Une matinée à Yopougon avec Tiakola et le maire Adama Bictogo, cinq jours avant son concert à Abidjan.",
+    "Tiakola and Mayor Adama Bictogo with the map of the commune": "Tiakola et le maire Adama Bictogo avec la carte de la commune",
+    "The brief": "Le brief",
+    "On Tuesday 15 December 2026, AToure brought Tiakola to Yopougon, Abidjan's largest commune, for a morning with its mayor, Adama Bictogo. Three stops, one match on the same team, and Brut Afrique and Ivorian media there to film it, five days before his concert at the Parc des Expositions.": "Le mardi 15 décembre 2026, AToure a emmené Tiakola à Yopougon, la plus grande commune d'Abidjan, pour une matinée avec son maire, Adama Bictogo. Trois étapes, un match dans la même équipe, et Brut Afrique et les médias ivoiriens pour le filmer, cinq jours avant son concert au Parc des Expositions.",
+    "AToure designed the day, set it up with the Mairie de Yopougon, ran it on the ground, brought in the media and made the film of the day.": "AToure a conçu la journée, l'a préparée avec la Mairie de Yopougon, l'a menée sur le terrain, a mobilisé les médias et a réalisé le film de la journée.",
+    "When": "Quand",
+    "15 December 2026": "15 décembre 2026",
+    "Our role": "Notre rôle",
+    "Concept. Strategy. Execution.": "Concept. Stratégie. Exécution.",
+    "In collaboration with": "En collaboration avec",
+    "The day": "La journée",
+    "The mayor welcomed Tiakola at the town hall and presented him with a framed map of the commune.": "Le maire accueille Tiakola à la mairie et lui remet une carte encadrée de la commune.",
+    "The mayor showed Tiakola the plans for the future of the square.": "Le maire présente à Tiakola les plans du futur aménagement de la place.",
+    "A community match: the mayor, Tiakola and young people from the neighbourhood on the same team.": "Un match de quartier : le maire, Tiakola et les jeunes de Yopougon dans la même équipe.",
+    "The moment that travelled": "Le moment qui a fait le tour",
+    "Brut Afrique asked. Tiakola answered.": "Brut Afrique a posé la question. Tiakola a répondu.",
+    "Watch on Instagram": "Voir sur Instagram",
+    "In the media": "Dans les médias",
+    "three reels": "trois reels",
+    "Concept, strategy, execution: AToure Management & Consulting. In collaboration with the Mairie de Yopougon.": "Concept, stratégie, exécution : AToure Management & Consulting. En collaboration avec la Mairie de Yopougon.",
     "Case studies": "Études de cas",
     "One firm for whoever needs to get in.": "Une seule société pour quiconque veut y entrer.",
     "We don't advise from a distance. We run it.": "Nous ne conseillons pas à distance. Nous pilotons.",
@@ -1204,6 +1227,7 @@
   /* Headings whose English splits across <br> / <em> nodes translate badly word
      by word, so they are swapped whole. Keyed on the element's own markup. */
   var FR_HTML = {
+    "A morning in Yopougon. <span class=\"mark\">One team.</span>": "Une matinée à Yopougon. <span class=\"mark\">Une seule équipe.</span>",
     "How we handle <span class=\"mark\">your data.</span>": "Comment nous traitons <span class=\"mark\">vos données.</span>",
     "The rules for <span class=\"mark\">using this site.</span>": "Les règles d'utilisation <span class=\"mark\">de ce site.</span>",
     "This page <span class=\"mark\">does not exist.</span>": "Cette page <span class=\"mark\">n'existe pas.</span>",

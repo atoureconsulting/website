@@ -380,3 +380,39 @@ footer nav{flex-wrap:wrap}
 .case-clip{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .35s ease;pointer-events:none}
 .case figure.is-playing .case-clip{opacity:1}
 .sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+
+/* case study: Tiakola à Yop */
+.tk-hero{margin:0;position:relative;border-bottom:1px solid var(--ink);background:var(--night)}
+.tk-hero img{width:100%;height:min(78vh,760px);object-fit:cover;object-position:50% 38%;display:block}
+.tk-hero figcaption{position:absolute;left:0;bottom:0;background:var(--paper);padding:.5rem .8rem;font-size:.8rem;border-top:1px solid var(--ink);border-right:1px solid var(--ink)}
+.tk-intro{display:grid;grid-template-columns:7fr 5fr;gap:clamp(32px,5vw,80px);align-items:start}
+.tk-lede{font-size:clamp(1.25rem,1.9vw,1.6rem);line-height:1.45;margin-top:16px;max-width:38ch}
+.tk-did{font-size:1.05rem;color:var(--ink-2);margin-top:20px;max-width:52ch}
+.tk-facts{border-top:1px solid var(--ink)}
+.tk-facts div{display:grid;grid-template-columns:150px 1fr;gap:16px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.tk-facts dt{font-size:.75rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);padding-top:.2rem}
+.tk-facts dd{font-weight:700}
+.tk-stops{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.tk-stops li{padding:24px 24px 0 0}
+.tk-stops li+li{padding-left:24px;border-left:1px solid var(--rule)}
+.tk-stops figure{aspect-ratio:4/5;overflow:hidden;background:var(--paper-2);margin-bottom:18px}
+.tk-stops img{width:100%;height:100%;object-fit:cover;display:block}
+.tk-n{display:block;font-size:.85rem;font-weight:800;color:var(--acc-ink);font-variant-numeric:tabular-nums}
+.tk-stops h3{font-size:1.45rem;margin:6px 0 10px}
+.tk-stops p{color:var(--ink-2)}
+.tk-moment{background:var(--night);color:var(--paper);--mute:#A29F97;--focus:var(--acc)}
+.tk-moment blockquote{margin-top:24px}
+.tk-q{font-size:clamp(1.6rem,3.4vw,3rem);font-weight:600;color:#C9C5BC;line-height:1.1}
+.tk-a{font-size:clamp(3rem,8vw,7.5rem);font-weight:800;letter-spacing:-.035em;line-height:.95;color:var(--acc);margin-top:12px}
+.tk-src{margin-top:28px;color:#C9C5BC}
+.tk-src a{color:var(--paper);font-weight:700;margin-left:8px;text-underline-offset:4px}
+.tk-media{display:grid;grid-template-columns:4fr 8fr;gap:clamp(32px,5vw,80px);align-items:start}
+.tk-outlets{list-style:none;margin-top:16px;border-top:1px solid var(--ink)}
+.tk-outlets li{padding:14px 0;border-bottom:1px solid var(--rule);font-size:1.15rem;font-weight:700}
+.tk-outlets span{font-weight:400;color:var(--mute);font-size:.95rem;margin-left:8px}
+.tk-credit{margin-top:24px;color:var(--ink-2);font-size:.95rem;max-width:40ch}
+.tk-gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tk-gallery figure{aspect-ratio:3/2;overflow:hidden;background:var(--paper-2)}
+.tk-gallery figure.wide{grid-column:1/-1;aspect-ratio:16/8}
+.tk-gallery img{width:100%;height:100%;object-fit:cover;display:block}
+@media(max-width:900px){.tk-intro,.tk-media{grid-template-columns:1fr}.tk-stops{grid-template-columns:1fr}.tk-stops li,.tk-stops li+li{padding:24px 0 8px;border-left:0}.tk-stops li+li{border-top:1px solid var(--rule)}.tk-facts div{grid-template-columns:120px 1fr}.tk-hero img{height:56vh}}
