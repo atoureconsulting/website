@@ -30,6 +30,14 @@
     "The day": "La journée",
     "The moment that travelled": "Le moment qui a fait le tour",
     "The film": "Le film",
+    "33 posts from 13 media and creator pages, ranked by views. Tap any tile to watch it where it ran.": "33 publications de 13 médias et créateurs, classées par vues. Touchez une vignette pour la voir là où elle a été publiée.",
+    "All": "Tous",
+    "Show all 33 posts": "Voir les 33 publications",
+    "views": "vues",
+    "likes": "j'aime",
+    "Watch on TikTok": "Voir sur TikTok",
+    "View on Instagram": "Voir sur Instagram",
+    "Views as counted on 19 December 2026. Instagram figures exclude Facebook cross posts. Photo posts show likes, as views are not public.": "Vues relevées le 19 décembre 2026. Les chiffres Instagram excluent les partages sur Facebook. Les photos affichent les j'aime, les vues n'étant pas publiques.",
     "Skip to content": "Aller au contenu",
     "The recap film of the day, made by AToure.": "Le film récapitulatif de la journée, réalisé par AToure.",
     "The strategy": "La stratégie",
@@ -1264,6 +1272,7 @@
      by word, so they are swapped whole. Keyed on the element's own markup. */
   var FR_HTML = {
     "A morning in Yopougon. <span class=\"mark\">One team.</span>": "Une matinée à Yopougon. <span class=\"mark\">Une seule équipe.</span>",
+    "Three things <span class=\"mark\">we took from it.</span>": "Trois leçons <span class=\"mark\">à retenir.</span>",
     "One minute in <span class=\"mark\">Yopougon.</span>": "Une minute à <span class=\"mark\">Yopougon.</span>",
     "Five days out, a concert needs <span class=\"mark\">a city behind it.</span>": "À cinq jours du concert, il faut <span class=\"mark\">une ville derrière soi.</span>",
     "A local visit became <span class=\"mark\">a national story.</span>": "Une visite de quartier devenue <span class=\"mark\">une affaire nationale.</span>",
@@ -1359,7 +1368,9 @@
     [/^(.+?) likes$/i, "$1 j'aime"],
     [/^(.+?) subscribers$/i, "$1 abonn\u00e9s"],
     [/^(.+?) articles$/i, "$1 articles"],
-    [/^(\d+) of (\d+) creators$/i, "$1 sur $2 cr\u00e9ateurs"]
+    [/^(\d+) of (\d+) creators$/i, "$1 sur $2 cr\u00e9ateurs"],
+    [/^(\d+)\.(\d+)([KM])$/, "$1,$2\u00a0$3"],
+    [/^(\d+)([KM])$/, "$1\u00a0$2"]
   ];
 
   var STORE = "atoure-lang";
