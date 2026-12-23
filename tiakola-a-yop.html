@@ -1,7 +1,7 @@
 <!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <meta name="description" content="AToure brought Tiakola to Yopougon for a morning with Mayor Adama Bictogo, five days before his Abidjan concert. Concept, strategy and execution by AToure, in collaboration with the Mairie de Yopougon.">
-<link rel="canonical" href="https://atoureconsulting.com/tiakola-a-yop.html">
+<link rel="canonical" href="https://atoureconsulting.com/tiakola-a-yop.html"><link rel="alternate" hreflang="en" href="https://atoureconsulting.com/tiakola-a-yop.html"><link rel="alternate" hreflang="fr" href="https://atoureconsulting.com/fr/tiakola-a-yop.html"><link rel="alternate" hreflang="x-default" href="https://atoureconsulting.com/tiakola-a-yop.html">
 <meta property="og:type" content="website"><meta property="og:title" content="Tiakola à Yop | AToure Management &amp; Consulting"><meta property="og:description" content="AToure brought Tiakola to Yopougon for a morning with Mayor Adama Bictogo, five days before his Abidjan concert. Concept, strategy and execution by AToure, in collaboration with the Mairie de Yopougon.">
 <meta property="og:image" content="https://atoureconsulting.com/og-tiakola.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:url" content="https://atoureconsulting.com/tiakola-a-yop.html">
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://atoureconsulting.com/og-tiakola.jpg">
@@ -174,7 +174,7 @@ var raf;tr.addEventListener("scroll",function(){cancelAnimationFrame(raf);raf=re
 function atEnd(){return tr.scrollLeft+tr.clientWidth>=tr.scrollWidth-4;}
 function step(d){if(d>0&&atEnd())go(0);else go(cur+d);}
 var pb=s.querySelector(".tk-play");
-function setBtn(){pb.setAttribute("aria-label",stopped?"Play slideshow":"Pause slideshow");pb.firstChild.innerHTML=stopped?"&#9654;":"&#10074;&#10074;";pb.setAttribute("aria-pressed",stopped?"true":"false");out.parentNode.setAttribute("aria-live",stopped?"polite":"off");}
+var FRL=document.documentElement.lang==="fr";function setBtn(){pb.setAttribute("aria-label",stopped?(FRL?"Lancer le diaporama":"Play slideshow"):(FRL?"Mettre le diaporama en pause":"Pause slideshow"));pb.firstChild.innerHTML=stopped?"&#9654;":"&#10074;&#10074;";pb.setAttribute("aria-pressed",stopped?"true":"false");out.parentNode.setAttribute("aria-live",stopped?"polite":"off");}
 function stop(){stopped=true;clearInterval(timer);setBtn();}
 s.querySelector(".tk-prev").addEventListener("click",function(){stop();step(-1);});
 s.querySelector(".tk-next").addEventListener("click",function(){stop();step(1);});

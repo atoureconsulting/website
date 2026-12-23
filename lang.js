@@ -30,6 +30,28 @@
     "The day": "La journée",
     "The moment that travelled": "Le moment qui a fait le tour",
     "The film": "Le film",
+    "IShowSpeed's mascot reveal at the AFCON Final": "La révélation de la mascotte par IShowSpeed à la finale de la CAN",
+    "6.1 billion digital impressions": "6,1 milliards d'impressions numériques",
+    "for the tournament, numbers never seen before in AFCON history.": "pour le tournoi, des chiffres jamais vus dans l'histoire de la CAN.",
+    "Equipment & filming permits": "Autorisations de matériel et de tournage",
+    "& privatisation of public spaces": "et privatisation d'espaces publics",
+    "MTN, Solibra & Snedai": "MTN, Solibra et Snedai",
+    "Miss Ivory Coast, Magic System & Afro B": "Miss Côte d'Ivoire, Magic System et Afro B",
+    "Miss Ivory Coast & Magic System": "Miss Côte d'Ivoire et Magic System",
+    "All ground transport, accommodation, hospitality, drone deployment & live stream production from start to finish, handled by AToure on the ground.": "Tout le transport sur place, l'hébergement, l'accueil, les drones et la production du direct, du début à la fin, gérés par AToure sur le terrain.",
+    "“Let's go to Africa” intro": "Intro « Let's go to Africa »",
+    "@ashton_small01 collab": "Collaboration avec @ashton_small01",
+    "@ashtonhall, the market lift": "@ashtonhall, l'effet sur le marché",
+    "@ashton_small01, work day in Cameroon": "@ashton_small01, journée de travail au Cameroun",
+    "“Day 14”, the biggest post of the tour": "« Day 14 », la plus grosse publication de la tournée",
+    "“God is amazing” night post": "Publication du soir « God is amazing »",
+    "Content before the event": "Contenu avant l'événement",
+    ": stories, polls, Q&As, countdowns": " : stories, sondages, questions et réponses, comptes à rebours",
+    "Chicken Shop teamed up with AToure to promote their “Seriously Good” Chicken and the launch of their new Honey Soy Wings. The goal: engage a Gen Z audience and make Chicken Shop trend across Instagram and TikTok through Manlikeisaac, integrating the brand into his short video content and 4M subscriber YouTube activation.": "Chicken Shop s'est associé à AToure pour promouvoir son poulet « Seriously Good » et le lancement de ses nouvelles Honey Soy Wings. L'objectif : toucher la génération Z et faire de Chicken Shop une tendance sur Instagram et TikTok grâce à Manlikeisaac, en intégrant la marque à ses vidéos courtes et à une activation sur sa chaîne YouTube de 4 millions d'abonnés.",
+    "From the first call to the final wrap, AToure handled every moving part so Ashton could focus on the content.": "Du premier appel au dernier jour, AToure a géré chaque détail pour qu'Ashton puisse se concentrer sur le contenu.",
+    "Google Ads (_gcl_*):": "Google Ads (_gcl_*) :",
+    "Meta Pixel (_fbp):": "Meta Pixel (_fbp) :",
+    "LinkedIn Insight Tag (li_*, bcookie):": "LinkedIn Insight Tag (li_*, bcookie) :",
     "33 posts from 13 media and creator pages, ranked by views. Tap any tile to watch it where it ran.": "33 publications de 13 médias et créateurs, classées par vues. Touchez une vignette pour la voir là où elle a été publiée.",
     "All": "Tous",
     "Show all 33 posts": "Voir les 33 publications",
@@ -1497,9 +1519,47 @@
     if (cta && cta.parentNode) list.insertBefore(li, cta.parentNode); else list.appendChild(li);
   }
 
+  /* Pages with a real French (or English) twin link to it with hreflang.
+     There the toggle moves between the two addresses instead of
+     translating in place, so each language has its own indexable page. */
+  function twins() {
+    var en = document.querySelector('link[rel="alternate"][hreflang="en"]');
+    var fr = document.querySelector('link[rel="alternate"][hreflang="fr"]');
+    return en && fr ? { en: en.getAttribute("href"), fr: fr.getAttribute("href") } : null;
+  }
+
+  function go(url) {
+    var u = url.replace(/^https?:\/\/[^\/]+/, "");
+    if (location.protocol === "file:" || location.hostname === "localhost" || location.hostname === "127.0.0.1") u = u.replace(/\/$/, "/index.html");
+    location.href = u + location.hash;
+  }
+
+  function startTwins(t) {
+    var here = document.documentElement.lang === "fr" ? "fr" : "en";
+    var saved = null;
+    try { saved = localStorage.getItem(STORE); } catch (e) {}
+    if (!saved && here === "en" && (navigator.language || "").toLowerCase().indexOf("fr") === 0) saved = "fr";
+    if (saved && saved !== here && !/[?&]lang=stay/.test(location.search)) { go(t[saved]); return; }
+    var box = document.getElementById("lang-toggle");
+    if (!box) return;
+    box.querySelectorAll("button").forEach(function (b) {
+      var code = b.dataset.lang;
+      b.setAttribute("aria-pressed", code === here ? "true" : "false");
+      b.classList.toggle("is-on", code === here);
+      var fresh = b.cloneNode(true);
+      fresh.addEventListener("click", function () {
+        try { localStorage.setItem(STORE, code); } catch (e) {}
+        if (code !== here) go(t[code]);
+      });
+      b.parentNode.replaceChild(fresh, b);
+    });
+  }
+
   function start() {
     injectStyles();
     injectToggle();
+    var t = twins();
+    if (t) { startTwins(t); return; }
     var saved = null;
     try { saved = localStorage.getItem(STORE); } catch (e) {}
     if (!saved) {

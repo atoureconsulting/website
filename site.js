@@ -22,6 +22,8 @@
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
   function fr() { return document.documentElement.lang === "fr"; }
+  /* French pages live under /fr/; links built here follow the page. */
+  function base() { return location.pathname.indexOf("/fr/") === 0 ? "/fr/" : "/"; }
 
   function script(src) {
     var s = document.createElement("script");
@@ -119,7 +121,7 @@
       bar.className = "ck";
       bar.setAttribute("role", "region");
       bar.setAttribute("data-no-translate", "");
-      bar.innerHTML = '<p><strong></strong><span class="ck-t"></span><a href="/privacy.html#cookies"></a></p><div class="ck-b"><button type="button" data-ck="reject"></button><button type="button" data-ck="accept"></button></div>';
+      bar.innerHTML = '<p><strong></strong><span class="ck-t"></span><a href="' + base() + 'privacy.html#cookies"></a></p><div class="ck-b"><button type="button" data-ck="reject"></button><button type="button" data-ck="accept"></button></div>';
       bar.querySelector("[data-ck=reject]").addEventListener("click", function () { choose("denied"); });
       bar.querySelector("[data-ck=accept]").addEventListener("click", function () { choose("granted"); });
       document.body.appendChild(bar);
@@ -146,7 +148,7 @@
     cta = document.createElement("div");
     cta.className = "mcta"; cta.setAttribute("role", "region"); cta.setAttribute("aria-label", "Contact");
     cta.setAttribute("data-no-translate", "");
-    cta.innerHTML = '<a class="mcta-go" href="' + (home ? "#contact" : "/index.html#contact") + '"></a><a href="https://wa.me/447456728616" target="_blank" rel="noopener">WhatsApp</a>';
+    cta.innerHTML = '<a class="mcta-go" href="' + (home ? "#contact" : base() + (base() === "/" ? "index.html" : "") + "#contact") + '"></a><a href="https://wa.me/447456728616" target="_blank" rel="noopener">WhatsApp</a>';
     document.body.appendChild(cta);
     document.documentElement.classList.add("has-mcta");
     if ("IntersectionObserver" in window) {

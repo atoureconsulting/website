@@ -72,3 +72,12 @@ Yaounde does not belong in any market list.
 
 The name is always "AToure Management & Consulting", in every language. Never
 translate it: not "Conseil" in French, not "Consultoría" in Spanish, and so on.
+
+## French pages
+
+The French site lives in `/fr/` and is generated, not hand edited. After
+changing any English page or a string in `lang.js`, rebuild it from the repo
+root with `node tools/build-fr.js` (needs `npm install jsdom` once). Add the
+French for any new copy to `lang.js` first; the script lists sentences the
+dictionary does not cover yet. New pages need a French title and description
+added to the `PAGES` list at the top of the script.
