@@ -67,9 +67,9 @@
 
   var css = document.createElement("style");
   css.textContent =
-    ".ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:90;max-width:560px;margin-left:auto;background:var(--night,#141413);color:#fff;padding:20px 22px;font:inherit;font-size:.9rem;line-height:1.5;box-shadow:0 12px 40px rgba(0,0,0,.25);border-top:3px solid var(--acc,#C9971F)}" +
+    ".ck{position:fixed;left:16px;right:16px;bottom:16px;z-index:90;max-width:560px;margin-left:auto;background:var(--night,#141413);color:#fff;padding:20px 22px;font:inherit;font-size:.875rem;line-height:1.5;box-shadow:0 12px 40px rgba(0,0,0,.25);border-top:3px solid var(--acc,#C9971F)}" +
     ".ck[hidden]{display:none}.ck p{margin:0 0 14px}.ck strong{color:var(--acc,#C9971F)}.ck a{color:#fff;text-decoration:underline}" +
-    ".ck-b{display:flex;gap:10px}.ck-b button{flex:1;font:inherit;font-weight:700;font-size:.9rem;padding:.75rem 1rem;cursor:pointer;border:1px solid #fff;background:none;color:#fff}" +
+    ".ck-b{display:flex;gap:10px}.ck-b button{flex:1;font:inherit;font-weight:700;font-size:.875rem;padding:.75rem 1rem;cursor:pointer;border:1px solid #fff;background:none;color:#fff}" +
     ".ck-b button[data-ck=accept]{background:var(--acc,#C9971F);border-color:var(--acc,#C9971F);color:#121212}" +
     ".ck-b button:hover{background:#fff;border-color:#fff;color:#121212}" +
     ".mcta{display:none}" +

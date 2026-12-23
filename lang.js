@@ -1462,7 +1462,7 @@
       "#lang-toggle{display:inline-flex;align-items:center;gap:2px;border:1px solid rgba(200,169,81,.45);" +
       "border-radius:3px;overflow:hidden;margin-left:.4rem;flex:0 0 auto;" +
       "background:rgba(13,12,10,.45);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);}" +
-      "#lang-toggle button{font-family:inherit;font-size:.75rem;font-weight:600;letter-spacing:.1em;" +
+      "#lang-toggle button{font-family:inherit;font-size:.8rem;font-weight:600;letter-spacing:.1em;" +
       "text-transform:uppercase;padding:.5rem .7rem;background:transparent;color:#FEFCF8;border:0;" +
       "cursor:pointer;line-height:1;transition:background .2s,color .2s;opacity:.72;}" +
       "#lang-toggle button.is-on{background:var(--gold,#C8A951);color:#0D0C0A;opacity:1;}" +
