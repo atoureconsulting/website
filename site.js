@@ -144,7 +144,7 @@
     if (document.querySelector('meta[name="robots"][content*="noindex"]')) return;
     var home = !!document.getElementById("contact");
     cta = document.createElement("div");
-    cta.className = "mcta";
+    cta.className = "mcta"; cta.setAttribute("role", "region"); cta.setAttribute("aria-label", "Contact");
     cta.setAttribute("data-no-translate", "");
     cta.innerHTML = '<a class="mcta-go" href="' + (home ? "#contact" : "/index.html#contact") + '"></a><a href="https://wa.me/447456728616" target="_blank" rel="noopener">WhatsApp</a>';
     document.body.appendChild(cta);

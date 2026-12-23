@@ -30,6 +30,7 @@
     "The day": "La journée",
     "The moment that travelled": "Le moment qui a fait le tour",
     "The film": "Le film",
+    "Skip to content": "Aller au contenu",
     "The recap film of the day, made by AToure.": "Le film récapitulatif de la journée, réalisé par AToure.",
     "The strategy": "La stratégie",
     "The goal": "L'objectif",
