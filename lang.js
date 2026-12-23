@@ -287,6 +287,7 @@
     "High profile projects, delivered on the ground. Each one required institutional access, security and local operations to work.": "Des projets de premier plan, réalisés sur le terrain. Chacun exigeait un accès institutionnel, de la sécurité et des opérations locales.",
     "Morocco · CAF and FRMF": "Maroc · CAF et FRMF",
     "Read the case": "Voir le projet",
+    "Next case": "Projet suivant",
     "State level access · 16M+ YouTube views": "Accès au niveau de l'État · plus de 16 M de vues YouTube",
     "AFCON 2025 Final": "Finale de la CAN 2025",
     "Institutional access through CAF and the Royal Moroccan Football Federation. State visas, permits and security from Casablanca to the Final in Rabat.": "Accès institutionnel via la CAF et la Fédération royale marocaine de football. Visas d'État, autorisations et sécurité de Casablanca jusqu'à la finale à Rabat.",

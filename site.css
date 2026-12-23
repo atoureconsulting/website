@@ -127,6 +127,20 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;
 footer nav{position:static;border:0;background:none;display:flex;gap:20px}
 footer a{text-decoration:none}
 footer nav a,.map-detail .case-go{display:inline-block;padding:5px 0}
+.nextc{border-top:1px solid var(--rule)}
+.nc{display:grid;grid-template-columns:5fr 7fr;align-items:stretch;color:var(--ink);text-decoration:none;border:1px solid var(--ink);margin:64px 0}
+.nc-txt{display:flex;flex-direction:column;gap:12px;padding:40px}
+.nc-t{font-size:clamp(2rem,3.6vw,3.2rem);font-weight:800;letter-spacing:-.03em;line-height:1.02}
+.nc-l{color:var(--mute);font-size:.95rem}
+.nc-go{margin-top:auto;font-weight:600}
+.nc-go::after{content:" \2192";display:inline-block;transition:transform .25s}
+.nc-img{position:relative;overflow:hidden;min-height:440px;border-left:1px solid var(--ink);background:var(--paper-2)}
+.nc-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 25%;display:block;transition:transform .6s}
+.nc:hover .nc-img img,.nc:focus-visible .nc-img img{transform:scale(1.04)}
+.nc:hover .nc-go::after,.nc:focus-visible .nc-go::after{transform:translateX(6px)}
+.nc:hover .nc-t{text-decoration:underline;text-decoration-color:var(--acc);text-decoration-thickness:4px;text-underline-offset:6px}
+@media(max-width:900px){.nc{grid-template-columns:1fr;margin:40px 0}.nc-img{order:-1;min-height:220px;border-left:0;border-bottom:1px solid var(--ink)}.nc-txt{padding:24px}}
+@media(prefers-reduced-motion:reduce){.nc-img img,.nc-go::after{transition:none}}
 .skip{position:absolute;left:-9999px;top:0;z-index:1000;background:var(--ink);color:var(--paper);padding:12px 16px;font-weight:700;text-decoration:none}
 .skip:focus{left:16px;top:16px}
 main{display:block}
